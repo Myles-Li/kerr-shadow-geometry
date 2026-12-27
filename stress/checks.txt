@@ -1,0 +1,11 @@
+Extreme Kerr, sin(theta)^2 just below and above the line threshold
+  sin2 = 26794919243112270647/50000000000000000000 exact sign = - reference = -6.602843198560271e-20 binary64 = -8.881784197001252e-16
+  sin2 = 10717967697244908259/20000000000000000000 exact sign = + reference = 6.325360031715238e-20 binary64 = -8.881784197001252e-16
+Near-extreme equator, 1-a^2 = 1e-24, r = 1+2e-12
+  eta exact = 125000000000750000000001500000000001/62500000000062500000000000000000000 reference = 2.00000000001 binary64 = 0.0
+Wrong-center control at x=7: squared distance 81 > 27. Correct center gives 25
+Line control: sign of radial potential at r = 1+1e-12 for x=-2-e, -2, -2+e is -,+,+
+Wrong visibility control at theta=pi/4, r=4: eta=0 but y^2 = -97/2
+Tampered endpoint certificates rejected (one outward dyadic step on each side).
+Stronger inner disk, exact rational supporting directions tested: 2891
+Deleting the inclination terms breaks both stronger disk bounds in the extreme equatorial case.

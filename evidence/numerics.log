@@ -1,0 +1,22 @@
+3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]
+Checking capture/check_capture.py
+Python 3.13.17, SymPy 1.14.0
+OK capture/check_capture.log 31 lines c04fdc9691285139477d7fa1ab81fe52b7a695b3554893606f98d5e42d88e755
+Checking comparison/check_disks.py
+Python 3.13.17, SymPy 1.14.0
+OK comparison/checks.log 17 lines 1e5eef4b687d452ecb668266c154624f9bf343a34cb062aa8616f0a3ecf2d6bf
+Checking stress/enclose.py
+OK stress/polygon.csv 15 lines 3b65609bccb31089d60c12da86897a4de3f59c3f5dac754141293d31ceaa86db
+Checking stress/checks.py
+OK stress/checks.txt 11 lines 2e931fd5184bef00ddacec9bcd6d0f2a7cb8481fa100b3cf7d484f464225ad39
+Checking stress/orbits.py
+OK stress/orbits.csv 15 lines 5a4bb4ed1b0c99660fbb30a80425b5c8089f7f243302edd6c73387b9b114b8fb
+Checking stress/optimal.py
+OK stress/optimal.csv 15 lines f35b7bb486d6e1e83b662f0ef9adf9eb2be4223d029c4d070ff0bf561e602e2c
+Checking stress/support.py
+OK stress/support.csv 15 lines 080b99d7d5a47e8b45225247b14dfbfb38c0bd1351daff6fc9d3272543f5622c
+Checking stress/conditioning.py
+OK stress/conditioning.csv 24 lines 78f9b4967ffbbada5f488c3f23a3eaf5bc430e1c2eb6595a32bd2a6cea92d404
+Checking stress/geometry.py
+OK stress/geometry.txt 20 lines 395a7712692e8b454d29518a36a2a09171eecd9a7bb9ff603964ff0ab5eb86ea
+All nine comparisons passed.

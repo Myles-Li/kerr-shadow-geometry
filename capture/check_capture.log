@@ -1,0 +1,32 @@
+Python 3.13.17, SymPy 1.14.0
+OK Hamiltonian separation
+OK Mino time derivative of t
+OK Mino time derivative of phi
+OK radial acceleration on the null level
+OK regular retarded-coordinate factor
+OK screen map to radial constant
+OK completed radial square (mixed terms cancel)
+OK strict convexity factor
+OK exterior critical R
+OK exterior critical R prime
+OK global exterior factorization
+OK critical eta
+OK rho derivative
+OK x derivative
+OK visible cosine derivative
+OK axis radius derivative
+OK axial h test
+OK axial h derivative
+OK extremal horizon root
+OK NHEKline endpoints
+OK threshold angle
+OK spurious horizon root at (-2,2)
+OK triple endpoint at (-2,sqrt(3))
+OK invisible eta=0 point at i=pi/4
+OK radial tangent square
+OK delta factor
+OK worst radius coefficient
+OK final positive polynomial
+OK extremal equatorial area
+A/(27*pi) = 0.898886423382477065
+All symbolic checks passed.

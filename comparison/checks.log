@@ -1,0 +1,18 @@
+Python 3.13.17, SymPy 1.14.0
+OK radial equivalence
+OK zero k
+OK disk reparametrization
+OK disk pair
+OK gap expansion
+OK outer radius
+OK inner certificate
+OK equatorial contact
+OK horizon radius
+OK inner deficit
+OK equatorial top
+OK extremal left face
+OK extremal right edge
+OK one-sided counterexample
+OK external critical orbit
+OK direct upper certificate
+All identities passed. Signs, domains and physical interpretation require the accompanying argument.

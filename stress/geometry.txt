@@ -1,0 +1,20 @@
+SymPy 1.14.0
+PASS horizontal parametrization
+PASS lifted graph slope
+PASS second derivative in x
+PASS tangent slack = disk slack
+PASS same family as in manuscript
+PASS extremal endpoint
+PASS missing side at extremality
+PASS radial tangent (w^2=k^2+d^2)
+PASS square in k
+PASS radial dual value
+PASS slower signed spin at r=2, u=5
+PASS extremal spin, u=5
+PASS slower signed spin at r=2, u=499/100
+PASS extremal spin, u=499/100
+PASS shifted squared gap on exterior branch
+V_B 4.94121680990820426
+ratio 0.957669130826256385
+equatorial j_A 0.768190281043771911
+relative angular scale 0.950937618441601871

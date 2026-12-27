@@ -1,0 +1,535 @@
+\documentclass[aps,prd,onecolumn,11pt,tightenlines,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{26,71,108}
+\usepackage[unicode,colorlinks=true,citecolor=ink,linkcolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdftitle={Disk geometry and area bounds for Kerr black hole shadows},pdfauthor={}}
+\newcommand{\C}{\mathcal C}
+\newcommand{\R}{\mathcal R}
+\newcommand{\A}{A_{\rm sh}}
+\newcommand{\B}{\mathcal B}
+\newcommand{\e}{\mathrm e}
+\newcommand{\diff}{\mathrm d}
+\begin{document}
+\title{Disk geometry and area bounds for Kerr black hole shadows}
+\begin{abstract}
+How much of a distant impact plane can a rotating black hole capture?
+We describe the filled Kerr shadow as the intersection of a one-parameter family of Euclidean disks.
+The horizontal span is the diameter of its unique largest inscribed disk.
+The vertical span is the diameter of its unique smallest enclosing disk and is the largest distance between any two shadow points.
+These results hold for every viewing angle, including the extremal shadow with a straight edge.
+At fixed spin we find sharp bounds uniform in inclination for a prescribed center. Aligning the spin directions and translating the shadows gives a strictly nested family at each inclination. At fixed mass and inclination, area decreases strictly with \(|a|/M\). We prove the Kerr case of the entropy and mass comparison proposed by Feng and L\"u.
+For nonzero spin and a known angular scale the extreme widths determine the dimensionless spin magnitude \(|a|/M\) and inclination up to equatorial reflection. At known nonpolar inclination their ratio suffices for \(|a|/M\).
+The observable is a vacuum geometrical cross section at infinity. Emission and propagation through matter lie outside the model.
+\end{abstract}
+\maketitle
+
+\section{Question and results}\label{sec:results}
+A ray traced backward from a distant observer can return to the sky, cross the past horizon, or approach a limiting radius asymptotically. This last possibility includes an exterior spherical orbit and, at extremality, the horizon itself.
+The last two possibilities define the closed shadow in the idealized experiment with illumination from past null infinity of a single exterior.
+In geometrical optics the same area measures capture of a parallel beam from infinity \cite{review,absorb}.
+For Schwarzschild the silhouette is circular. Away from the rotation axis, spin displaces the silhouette and changes its shape. On the axis it changes only the radius.
+For a general convex silhouette, two coordinate spans alone leave considerable freedom in the area.
+
+Let \(M>0\), \(|a|\le M\), and \(0\le i\le\pi\) be the Kerr mass, signed rotation parameter and polar viewing angle.
+Use units \(G=c=\hbar=k_B=1\). In the asymptotic screen convention of Ref.~\cite{feng}, let \((x,y)\) be impact coordinates divided by \(M\).
+Define
+\begin{equation}\label{eq:params}
+ j=a/M,\quad d=\sqrt{1-j^2},\quad s=j\sin i,\quad q=j^2-s^2,\quad
+ u=x-2s,\quad S=2\pi M^2(1+d).
+\end{equation}
+Here \(S\) is one quarter of the Kerr horizon area. Write \(\C\) for the shadow in \((u,y)\), \(\A=M^2|\C|\) for its physical area, and \(\B(b,R)\) for the closed disk centered at \((b,0)\) of radius \(R\) in this plane.
+Spin reversal reflects the horizontal coordinate. Equatorial reflection preserves the set.
+The translation in Eq.~\eqref{eq:params} agrees with the leading displacement at small spin \cite{shape}, and will be used exactly at all spins.
+
+\textit{Disk theorem.} The full region obeys
+\begin{equation}\label{eq:disks}
+ \C=\bigcap_{h>-1}\B\big(sh,\sqrt{B_q(h)}\big),\qquad
+ B_q(h)=\frac{(h+3)^3}{h+1}-q(h+3)(h+1).
+\end{equation}
+If its horizontal projection is \([L,U]\), put \(I=(U-L)/2\), \(m_0=(L+U)/2\), and let \(h_*\) minimize \(B_q\). Then
+\begin{equation}\label{eq:optimal}
+ \B(m_0,I)\subseteq\C\subseteq\B(sh_*,V),\qquad V=\sqrt{B_q(h_*)}.
+\end{equation}
+Both disks are uniquely optimal even among centers anywhere in the plane. The minimum width is \(2I\), the Euclidean diameter is \(2V\), and the latter is attained vertically.
+The key is that every disk in Eq.~\eqref{eq:disks} has its center on the same line. Every one contains the disk spanned by the horizontal endpoints. Two opposite tips certify the smallest cover.
+
+\textit{Area theorem.} With \(\gamma=\arcsin |j|\),
+\begin{equation}\label{eq:area}
+ 27\frac{1+d}{2}
+ \ \le\ 27\cos^2(\gamma/3)\ \le\ I^2\ \le\ \frac{\A}{\pi M^2}
+ \ \le\ V^2\ \le\ 27-3q\ \le\ 27 .
+\end{equation}
+The bound \(I\ge 3\sqrt3\cos(\gamma/3)\) is sharp for every spin, attained at the equator.
+In particular we obtain the Kerr specialization of Eq.~(7.1) of Ref.~\cite{feng},
+\begin{equation}\label{eq:feng}
+ \frac{S}{4\pi}\le\frac{\A}{27\pi}\le M^2 .
+\end{equation}
+Equality on either side occurs precisely at \(a=0\).
+Section~\ref{sec:fixed} gives a separate proof of Eq.~\eqref{eq:feng} by a polynomial identity at a prescribed center. It also proves strict nesting after aligning the spin signs by reflection and translating at fixed inclination.
+Section~\ref{sec:support} derives the directional widths and shows what can be inferred from the two extreme widths when the scale is known.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=.88\linewidth]{disks.pdf}
+\caption{\label{fig:disk}Extremal equatorial shadow for \(j=1\) in the original \((x,y)\) plane. Horizontal ticks denote \(-2,2,7\). Left, three constraints from Eq.~\eqref{eq:disks} with \(h=-1/3,0,2\), clipped to the frame. The limiting line \(x=-2\) contributes only the highlighted segment. Right, the largest inscribed disk (dotted) has center \(x=5/2\) and radius \(9/2\). The smallest enclosing disk (dashed) has center \(x=2\) and radius \(\sqrt{27}\). The two drawn diameters certify optimality.}
+\end{figure}
+
+Known analytic ingredients include the separated null dynamics \cite{null}, special areas and fits \cite{cunha}, area quadratures \cite{good}, and the extremal segment \cite{line,shape}.
+Takahashi \cite{taka} identified the coordinate spans as the two extreme sizes and stated their Kerr ranges in Eqs.~(17)--(18).
+A Euclidean diameter bound of \(6\sqrt3\) would already imply the upper area bound by the isodiametric inequality.
+Here we obtain actual disk inclusions and the ordering of all projected widths.
+The equatorial top is known explicitly \cite{zak}.
+Wong and Mummery \cite{wong} analyze conics of fixed turning radius and the physically accessible arcs.
+Equation~\eqref{eq:disks} instead tests membership by simultaneous inequalities. Its parameter can traverse values unrelated to a physical turning radius.
+Our interest is in what the entire family implies for optimal disks, all directions, area and spin ordering.
+We make no assertion about a general rotating solution of Einstein's equations.
+
+
+\section{From light rays to a closed planar body}\label{sec:ray}
+\subsection{Distant initial data}
+Scale lengths by \(M\) and use the exterior \(r>r_+=1+d\).
+Write \(A=r^2+j^2,\ \Delta=(r-1)^2-d^2,\ \Sigma=r^2+j^2\cos^2\theta\).
+In Boyer--Lindquist coordinates the metric is
+\begin{equation}\label{eq:metric}
+ g=-\frac{\Delta}{\Sigma}(\diff t-j\sin^2\theta\,\diff\phi)^2+
+ \frac{\Sigma}{\Delta}\diff r^2+\Sigma\,\diff\theta^2+
+ \frac{\sin^2\theta}{\Sigma}(A\,\diff\phi-j\,\diff t)^2 .
+\end{equation}
+Let \(P\) be the momentum covector, \(p\) its angular part, \(Z\) the axial rotation field on the round unit sphere, \(E=-P_t\), and \(\ell=p(Z)\).
+Inversion gives the null Hamiltonian \(\mathcal H=g^{-1}(P,P)/2\) in separated form,
+\begin{equation}\label{eq:ham}
+ 2\Sigma\mathcal H=\Delta P_r^2-H^2/\Delta+K,\qquad
+ H=AE-j\ell,\qquad K=|p-jE Z^\flat|_{S^2}^2 .
+\end{equation}
+The metric dual \(Z^\flat\) is smooth even at a pole. The cyclic momenta are constant. Rotation invariance gives \(\{K,\ell\}=0\), hence conservation of \(K\).
+On \(\mathcal H=0\) the Hamiltonian \(\Sigma\mathcal H\) parametrizes the same rays by Mino time \(\lambda\), with \(\diff\tau_{\rm aff}=\Sigma\,\diff\lambda\).
+Future-directed rays reaching infinity have \(E>0\). Set \(E=1\) after differentiation.
+The time coordinate increases along them throughout the exterior because \(A^2-j^2\Delta\sin^2\theta>0\) makes \(\diff t\) timelike. A dot denotes \(\diff/\diff\lambda\).
+Hamilton's equations yield
+\begin{equation}\label{eq:motion}
+ \dot r=\Delta P_r,\qquad \dot r^2=\R=H^2-\Delta K,\qquad
+ \ddot r=\tfrac12\R',\qquad \dot t=AH/\Delta+j(\ell-j\sin^2\theta).
+\end{equation}
+Indeed \(\ddot r=\Delta'\Delta P_r^2/2+\Delta(H^2/\Delta)'/2\), including at a turn.
+The angular vector field on \(T^*S^2\) is \(X_{K/2}+(jH/\Delta)X_\ell\).
+On compact exterior radial intervals it is smooth and the motion stays in the compact bundle \(|p|\le\sqrt K+|j|\).
+This excludes any loss of a ray at a latitude turning point or coordinate pole.
+
+Choose the outgoing branch received at infinity and follow it backward.
+In reciprocal radius \(v=1/r\) and retarded time \(T=t-\int A\,\diff r/\Delta\),
+\begin{equation}\label{eq:infty}
+ \dot v=-\sqrt{[1+(j^2-j\ell)v^2]^2-v^2(1-2v+j^2v^2)K},\qquad
+ \dot T=j(\ell-j\sin^2\theta)+\frac{AK}{H+\sqrt{\R}} .
+\end{equation}
+These expressions and \(H/\Delta\) extend smoothly to \(v=0\), with \(\dot v=-1\).
+The angular base velocity is \(p^\sharp+j(H/\Delta-1)Z\), tending to \(p_\infty^\sharp\) in the original azimuth.
+Ordinary local existence and uniqueness therefore give a ray for every limiting angular position and covector. Reconstruct \(P_r=\sqrt{\R}/\Delta\) for small positive \(v\).
+In the round orthonormal frame, \(r^2/\dot r\to1\) gives \(x=-p_\infty(e_\phi)\), \(y=p_\infty(e_\theta)\) from the screen slopes in Eqs.~(2.20)--(2.22) of Ref.~\cite{feng}.
+At each pole fix one orthonormal frame for the entire screen. In local sphere coordinates the angular position satisfies \(\omega(v)=\omega_\infty-vp_\infty^\sharp+O(v^2)\), so the same projection uses the components in this common frame. A change of frame acts by a plane isometry. Thus, with \(\xi=\ell\) and \(\eta=K-(\ell-j)^2\),
+\begin{equation}\label{eq:screen}
+ \xi=-x\sin i,\quad \eta=y^2+(x^2-j^2)\cos^2 i,\quad
+ K=(x+s)^2+y^2=\rho^2,\quad H=r^2+j^2+sx,\quad \rho\ge0 .
+\end{equation}
+At a pole \(Z=0\), so \(\ell=0,\ K=x^2+y^2\).
+No positivity restriction on \(\eta\) is appropriate for the filled region. Even the origin can have \(\eta<0\).
+
+\subsection{Which rays escape?}\label{sec:escape}
+Define
+\begin{equation}\label{eq:F}
+ F(r)=H-\rho\sqrt{\Delta},\qquad m(x,y)=\min_{r\ge r_+} F(r).
+\end{equation}
+This uses the positive branch of the radial test. For the corresponding root classification via \(H^2/\Delta\), see Eqs.~(44)--(51) of Ref.~\cite{wong}.
+The minimum exists by coercivity. In the exterior \(F''=2+\rho d^2/\Delta^{3/2}\ge2\).
+When \(\rho=0\), \(F=r^2+q>0\). Otherwise \(\R\ge0\) everywhere outside forces \(H>0\) there, since \(H\) is positive far away and cannot vanish while \(\Delta\rho^2>0\).
+Consequently \(m\ge0\) is equivalent to \(\R\ge0\) on \([r_+,\infty)\), with continuity supplying the endpoint.
+Strict positivity on the closed interval likewise corresponds to \(m>0\).
+
+For \(m>0\) the ray reaches the horizon transversely.
+The Mino travel time is finite by Eq.~\eqref{eq:infty} and positivity on the remaining compact interval.
+Affine time from any finite exterior radius is finite as well.
+Here \(H(r_+)>0\). Near the past horizon use \(T\) and \(\psi=\phi-\int j\,\diff r/\Delta\).
+Substitution in Eq.~\eqref{eq:metric} cancels the singular radial terms and leaves the cross term
+\(-2(\diff T-j\sin^2\theta\,\diff\psi)\diff r\).
+The determinant away from the polar coordinate singularity is still \(-\Sigma^2\sin^2\theta\).
+The lifted rotation in this chart has coefficient \(jK/(H+\sqrt{\R})\) and the new radial momentum is \(-K/(H+\sqrt{\R})\).
+In fact \(2\Sigma\mathcal H=\Delta\widetilde P_r^2+2H\widetilde P_r+K\) with the new radial momentum \(\widetilde P_r\). This form on the angular cotangent bundle extends smoothly through the horizon, including at extremality.
+On a horizon section of constant \(T\) the area element is \(M^2(r_+^2+j^2)\sin\theta\,\diff\theta\,\diff\psi\) with dimensions restored, giving \(S\) in Eq.~\eqref{eq:params}.
+The Kerr isometry \((t,\phi)\mapsto(-t,-\phi)\) followed by affine reversal preserves \(E,\ell,K\), reverses the polar momentum and changes the sign of the radial velocity. Resetting the azimuth by axial symmetry therefore gives the future-incident capture problem with the same radial potential and an isometric screen.
+
+For \(m<0\), strict convexity gives a largest zero \(r_0>r_+\) of \(F\) with \(F'(r_0)>0\).
+The potential has a simple zero there, \(\R'(r_0)>0\). The integral of \(\diff r/\sqrt{\R}\) to the turn converges. Equation~\eqref{eq:motion} enforces a bounce.
+The ray returns to past null infinity, where the incoming sign and advanced time give the same regularity as in Eq.~\eqref{eq:infty}.
+
+For \(m=0\) an exterior minimum at \(r_0\) has \(F=F'=0\), and \(\R=\R'=0,\ \R''>0\).
+Since \(\R\sim\R''(r_0)(r-r_0)^2/2\), the time integral diverges logarithmically as \(r\to r_0\), \(\dot r\to0\). Affine time diverges too, since \(\Sigma\ge1\).
+A constant radial solution exists by Hamilton's equations. Conversely at an exterior double zero, \(4rH=2(r-1)\rho^2\) implies \(H>0\), so this is the global minimum of \(F\).
+One can check accessibility independently. With \(\Delta_0=\Delta(r_0)\),
+\begin{equation}\label{eq:double}
+ \R(r)=(r-r_0)^2\left[(r+r_0)^2-\frac{4r_0\Delta_0}{(r_0-1)^2}\right].
+\end{equation}
+The bracket is at least \((r_0-1)^2>0\) for \(r\ge r_+\).
+
+A zero minimum at the horizon is impossible for \(d>0\) since \(F'(r_++ )=-\infty\) for \(\rho>0\).
+For \(d=0\), it requires exactly \(sx=-2,\ \rho\le2\) by \(F'(1+)=2-\rho\).
+Then \(\R=(r-1)^2[(r+1)^2-\rho^2]\), a double or, at \(\rho=2\), triple zero. Both take infinite Mino and affine time. The multiplicities and the outer obstruction for \(\rho>2\) also follow from Eqs.~(A3)--(A7) of Ref.~\cite{wong}.
+A horizon double zero alone is insufficient. At \(j=s=1\), the point \((-2,2)\) has \(\rho^2=5\) and turns at \(\sqrt5-1>1\).
+
+\subsection{Boundary, area and limiting parameters}
+We have identified \(\C=\{(u,y)\mid m(u+2s,y)\ge0\}\).
+Writing \(r=r_++w\) gives joint continuity of \(m\) in screen data and parameters. Indeed the continuous function being minimized diverges uniformly as \(w\to\infty\) on compact parameter and screen sets.
+The minimum of the concave screen functions \(F(r)\) is concave.
+At the translated point \(P_0=(-3s,0)\), \(m(-s,0)>0\).
+At \(r=3\) the inequality \(F\ge0\) gives \((\sqrt{3+j^2}-|s|)\rho\le9+q\), a common bound.
+Thus \(\C\) is a compact convex body. Every segment from \(P_0\) to a point of the body has \(m>0\) except possibly at its far endpoint.
+Extending a segment beyond a zero of \(m\) gives \(m<0\) by the same concavity.
+Hence the crossing set is precisely the interior, dense in the body, and \(m=0\) describes exactly its boundary.
+Contraction toward \(P_0\) by any factor \(0<\alpha<1\) puts a copy of area \(\alpha^2|\C|\) in the interior.
+Letting \(\alpha\uparrow1\) proves boundary nullity. The closed and open conventions have identical area.
+Joint continuity, the common bound and convergence of indicators off the limiting boundary now imply continuity of area by dominated convergence, including across extremality.
+
+
+\subsection{Visible interval and closure}\label{sec:branch}
+Take \(s>0\) by reflection. The exterior double zeros give the familiar spherical-orbit branch \cite{feng,review},
+\begin{align}
+ \rho(r)&=\frac{2r\sqrt\Delta}{r-1},&
+ x(r)&=\frac{r^3-3r^2+j^2(r+1)}{s(r-1)},\label{eq:param}\\
+ b(r)&=\frac{x(r)+s}{\rho(r)},&
+ y_\pm(r)&=\pm\rho(r)\sqrt{1-b(r)^2}.\label{eq:b}
+\end{align}
+Substitution yields \(\eta=r^3[4j^2-r(r-3)^2]/[j^2(r-1)^2]\).
+Visibility is equivalent to \(|b|\le1\), since real screen data give a ray and Eq.~\eqref{eq:double} excludes any outer barrier.
+For example at \(j=1,\ i=\pi/4,\ r=4\) one finds \(\eta=0\) but \(y^2=-97/2\).
+Along the branch
+\begin{equation}\label{eq:mono}
+ \rho'=\frac{2\sqrt\Delta}{r-1}+\frac{2rd^2}{\sqrt\Delta(r-1)^2}>0,\qquad
+ sx'=\sqrt\Delta\,\rho',\qquad
+ b'=\frac{\rho'(r^2+q)}{s\rho^2}>0 .
+\end{equation}
+The limiting value of \(b\) at infinity is \(+\infty\).
+For \(d>0\) its limit at \(r_+\) is \(-\infty\), giving two unique endpoints \(b=\pm1\).
+For \(d=0\) the left limit is \((s^2-2)/(2s)\). If \(s<\sqrt3-1\), both endpoints are exterior.
+Otherwise the left end is the limit \(r\downarrow1\).
+The horizon test in Sec.~\ref{sec:escape} supplies exactly the missing face
+\begin{equation}\label{eq:face}
+ x=-2/s,\qquad |y|\le\sqrt{8-s^2-4/s^2}.
+\end{equation}
+This is a point at threshold. Its endpoints agree with the two limiting branches \cite{line,shape,wong}.
+
+For \(s=0\) one obtains a disk of radius \(\min_{r>r_+}(r^2+j^2)/\sqrt{\Delta}\).
+The derivative has the sign of \(J=r^3-3r^2+j^2(r+1)\).
+Here \(J(r_+)=-(r_+-1)(r_+^2+j^2)\le0,\ J'(r_+)=-2j^2\) and \(J''=6(r-1)>0\), giving exactly one exterior zero.
+The radii at \(j=0\) and \(|j|=1\) are \(3\sqrt3\) and \(2(1+\sqrt2)\).
+
+For \(s>0\), vertical slices and Eq.~\eqref{eq:mono} give
+\begin{equation}\label{eq:quadrature}
+ |\C|=2\int_{r_{\rm left}}^{r_{\rm right}}y_+(r)x'(r)\,\diff r .
+\end{equation}
+The face lies at a single abscissa. It closes the curve while contributing zero to this integral.
+For \(s=j=1\), \(x=(r-1)^2-2,\ y_+^2=r^3(4-r)\) over \([1,4]\).
+Substituting \(r=2+2\cos\alpha\) gives \(|\C|=15\sqrt3+16\pi\) \cite{cunha}.
+With an upper branch alone Eq.~(A.3) of Ref.~\cite{feng} requires the factor two in Eq.~\eqref{eq:quadrature}. The decimal in their Eq.~(A.4) agrees with \((15\sqrt3+16\pi)/(27\pi)\), including the \(\pi\) in the denominator.
+
+\section{The disk representation and its optimal circles}\label{sec:disk}
+\subsection{An identity with two independent variables}
+Define the slack \(D(h)=B_q(h)-(u-sh)^2-y^2\).
+Writing \(t=h+1>0\) and \(c=1-q=d^2+s^2\) gives
+\begin{equation}\label{eq:expand}
+ B_q(t-1)=ct^2+(4+2c)t+12+8/t,\qquad
+ D''(h)=2d^2+16/t^3>0 .
+\end{equation}
+In particular the radii are real. Let \(k=\sqrt\Delta\) at any \(r\ge r_+\).
+Expansion using \(\rho^2=(u+3s)^2+y^2\) gives
+\begin{equation}\label{eq:identity}
+ (h+1)\left[D(h)+\big((h+3)k-\rho\big)^2\right]
+ =(h+3)\left[2(h+1)F(r)+\big(2-(h+1)(r-1)\big)^2\right].
+\end{equation}
+If \(F\ge0\) throughout, fix \(h\) and set \(k=\rho/(h+3)\), using \(r=1+\sqrt{d^2+k^2}\). The square on the left vanishes, so \(D(h)\ge0\).
+Conversely, given \(D\ge0\) throughout, fix \(r>r_+\) and take \(h+1=2/(r-1)\).
+The square on the right vanishes, so \(F(r)\ge0\).
+Continuity reaches the horizon. This proves Eq.~\eqref{eq:disks} for the whole body.
+At extremality, the coefficient of \(t^2\) in \(D\) vanishes. The remaining linear coefficient is \(4+2sx\), which explains the limiting half-plane constraint in Fig.~\ref{fig:disk}.
+One can also see the origin of Eq.~\eqref{eq:identity} by writing \(F=2+sx+k^2-\rho k+2\sqrt{k^2+d^2}\).
+Use \(2\sqrt{w}=\inf_{z>0}(z+w/z)\) for \(w\ge0\).
+Requiring \(F\ge0\) for every \(k\ge0\) is then equivalent to nonnegativity of the resulting quadratic for every \(z>0\) and \(k\ge0\).
+At fixed \(z\) its minimum is at \(k=\rho z/[2(z+1)]\).
+The minimum is \(D(h)/[2(h+3)]\) for \(h=2/z-1\). At \(k=d=0\) the infimum over \(z\) is only a limit.
+
+Strict inequalities at every finite \(h\) would still retain some critical rays. For \(j=s=1,\ x=-2,\ y=0\), the slack is \(3+8/t>0\), while \(F(1)=0\).
+
+\subsection{Optimal disks with unrestricted centers}\label{sec:free}
+By reflection assume \(s\ge0\).
+Symmetry in \(y\) and convexity put \((L,0),(U,0)\) in the body.
+Each disk of Eq.~\eqref{eq:disks} contains them, so its radius is at least \(I+|m_0-sh|\).
+This proves the inner inclusion of Eq.~\eqref{eq:optimal}.
+Projection forces any inscribed disk to have radius at most \(I\), and at equality its center has abscissa \(m_0\).
+There is only one rightmost point. Indeed \(sh+\sqrt{B_q(h)}\) diverges at both ends of the parameter range and attains its minimum. That minimum is \(U\), by intersection of the axial intervals.
+The corresponding disk meets \(u=U\) just at \(y=0\).
+This fixes the ordinate of the maximizing center even if the left edge is vertical.
+
+Equation~\eqref{eq:expand} gives a unique minimum of \(B_q\), at \(h_*=t_*-1\).
+With \(r=1+2/t_*\) its equation agrees with the upper-tip cubic of Ref.~\cite{wei}, Eq.~(3.6). Explicitly,
+\begin{equation}\label{eq:height}
+ ct_*^3+(2+c)t_*^2=4,\quad 1\le t_*\le\sqrt2,\qquad
+ V^2=3ct_*^2+(8+4c)t_*+12 .
+\end{equation}
+The points \(P_\pm=(sh_*,\pm V)\) have slack
+\begin{equation}\label{eq:tips}
+ (h+1)D(h)=(h+1-t_*)^2\big[d^2(h+1)+4+2c(1+t_*)\big].
+\end{equation}
+Both therefore belong to \(\C\). Averaging their squared distances to an arbitrary center \(P\) shows that any covering radius squared is at least \(V^2+|P-(sh_*,0)|^2\).
+This proves the outer assertion of Eq.~\eqref{eq:optimal} including uniqueness.
+Every width is at least \(2I\), by projection of the inner disk.
+All pairwise distances are at most \(2V\), with equality at \(P_+,P_-\).
+For \(s>0\), a contact with the enclosing circle requires \(D'(h_*)=0\), hence \(u=sh_*\). This leaves exactly these two tips. In particular, the body cannot itself be a disk, since a disk would coincide with its smallest enclosing disk.
+Thus the bounds by \(I^2,V^2\) on normalized area are strict when \(s\ne0\), since distinct full-dimensional nested compact convex bodies differ by positive area.
+
+The minimum of \(B_q\) decreases strictly in \(q\), by evaluating at the previous minimizer.
+At the two ends \(q=1,0\), Eq.~\eqref{eq:height} gives the sharp range
+\begin{equation}\label{eq:diam}
+ 4(1+\sqrt2)\le \operatorname{diam}\C=2V\le6\sqrt3 .
+\end{equation}
+The lower endpoint is extremal axial. The upper endpoint occurs exactly when \(j\cos i=0\).
+The two contact points certify the bound on every chord.
+
+\textit{Relation to the known normal formula.}
+The two inclusions also have a short derivation on the visible branch.
+In the original coordinates let \(G(x)=x^2+y_+(x)^2\) with \(s>0\).
+Equation~(46) of Ref.~\cite{shape} gives the horizontal intercept of the normal, \(x+y_+y_+'=s(r+1)/(r-1)\).
+Thus, using Eq.~\eqref{eq:mono},
+\[
+ G'(x)=2s\frac{r+1}{r-1},\qquad
+ G''(x)=-\frac{2s^2}{(r-1)^3+d^2}<0 .
+\]
+Write \(l=L+2s,\ b=U+2s\). At the endpoints \(G(l)\ge l^2,\ G(b)=b^2\), using the upper limit at a vertical face.
+The chord inequality gives \(y_+^2\ge(x-l)(b-x)\).
+The top \(x_*=s(h_*+2)>0\) is interior to the horizontal interval since the only possible vertical face is at negative \(x\) and ordinary endpoints have zero height.
+There the tangent to \(G\) has slope \(2x_*\), so \(y_+^2\le V^2-(x-x_*)^2\).
+These bounds give the same two disks. The disk family also allows comparison across parameters without tracking the visible interval.
+
+
+\section{Sharp bounds at a prescribed center and spin ordering}\label{sec:fixed}
+Put \(p\in[1,3]\) for the unique solution of \(p(3-p)^2=4j^2\), and set \(R=\sqrt p(9-p)/2\).
+Existence and uniqueness follow from strict decrease on this interval.
+Then
+\begin{equation}\label{eq:fixed}
+ \B(0,R)\subseteq\C\subseteq\B(0,\sqrt{27-3q}).
+\end{equation}
+The center in physical coordinates is \((2a\sin i,0)\).
+The outer inclusion uses \(h=0\). It can already be seen on the exterior boundary by simplifying the standard orbit formulas \cite{shape},
+\[
+ 27-3q-(x-2s)^2-y^2=(r-3)^2\left(2+\frac{d^2}{(r-1)^2}\right).
+\]
+The endpoints control the whole extremal face, and the axial case follows directly from the disk family.
+For the inner one, reflect to \(s\ge0\). For \(0\le h<1\),
+\(B_q(-h)-B_q(h)=8h[q+2h^2/(1-h^2)]\ge0\).
+It suffices to bound the radii for \(h\ge0\).
+The following completion of squares follows by expanding with \(4j^2=p(3-p)^2\),
+\begin{align}
+ (4h+3)\big[B_q(h)-(R+hs)^2\big]
+ &=[(4h+3)s-hR]^2 \nonumber\\
+ &\quad+\frac{h+3}{h+1}[h+3-p(h+1)]^2[(4-p)h+3-p]\ge0 .
+ \label{eq:sos}
+\end{align}
+The triangle inequality gives the inclusion.
+At fixed spin these are the best uniform inner radius \(R\) and uniform outer radius \(\sqrt{27}\) for this prescribed translation over all inclinations.
+Indeed take the equatorial view \(s=j\ge0\).
+For \(p>1\), \(h=(3-p)/(p-1)\) makes both squares in Eq.~\eqref{eq:sos} vanish, giving contact at \(u=-R,\ y=0\).
+At \(p=1\) this contact is \(u=-4\) on Eq.~\eqref{eq:face}.
+For the outer bound the tips in Eq.~\eqref{eq:tips} are \((0,\pm\sqrt{27})\).
+Figure~\ref{fig:disk} shows why prescribing the center matters.
+
+For an independent proof of the area comparison, observe that
+\begin{equation}\label{eq:p}
+ 4d^2=(p-1)^2(4-p),\qquad 27-R^2=j^2(12-p)/p .
+\end{equation}
+Hence \(1+d\le p\) and \(27-R^2\le11(1-d)\). Thus
+\begin{equation}\label{eq:area2}
+ \frac{27}{2}(1+d)\le16+11d\le R^2\le\frac{\A}{\pi M^2}\le27-3q\le27 .
+\end{equation}
+The first gap is \(5(1-d)/2\). When \(q=0\) and \(s\ne0\), only the two tips contact the outer circle by Sec.~\ref{sec:free}. Compactness then leaves a positive-area patch uncovered.
+For \(j=0\) both bounding disks agree. This proves Eq.~\eqref{eq:feng} and its equality statement.
+
+Geodesic capture areas at different spins and inclinations appear in Fig.~3 of Ref.~\cite{absorb}. The Kerr curve in Fig.~5(a) of Ref.~\cite{zhou} exhibits the decrease of area with spin at \(80^\circ\).
+We now prove a set comparison at every fixed inclination.
+For this comparison we reflect any negative-spin screen to the positive-spin orientation before translating.
+At fixed \(i\), denote the translated shadow by \(\C_j\).
+For each \(h\) the inequality in Eq.~\eqref{eq:disks} can be written as
+\begin{equation}\label{eq:joint}
+ (u-hj\sin i)^2+y^2+(h+3)(h+1)j^2\cos^2 i\le (h+3)^3/(h+1).
+\end{equation}
+This is convex jointly in \((u,y,j)\).
+Since \(\C_j\subseteq\C_0\), for \(0\le\lambda<1\) and \(0<j\le1\) we obtain
+\begin{equation}\label{eq:nest}
+ \C_j\ \subsetneq\ (1-\lambda)\C_0+\lambda\C_j\ \subseteq\ \C_{\lambda j},
+\end{equation}
+where the sum takes all indicated convex combinations.
+Indeed \(\C_j\) misses the rightmost point of \(\C_0\) by Eq.~\eqref{eq:fixed} and the tip test, so the middle set extends farther right than \(\C_j\).
+The inclusion yields strict decrease of area with \(|j|\) at every fixed inclination, using reflection for the opposite sign. In equatorial views the top and bottom tips are shared, so the smaller set can touch the larger boundary.
+
+
+\section{Directional widths and the sharp bound with a free center}\label{sec:support}
+\subsection{The support function}
+Assume \(s\ge0\), and let \(n=(n_1,n_2)\) be a unit vector.
+The support of \(\C\) in direction \(n\) is the maximum of \(n_1 u+n_2y\).
+With \(c=1-q\), define
+\begin{equation}\label{eq:support}
+ f_q(z)=\inf_{h>-1}\{\beta(h)+zh\},\qquad \beta(h)=\sqrt{B_q(h)},\qquad |z|\le\sqrt c .
+\end{equation}
+We claim that the support equals \(f_q(sn_1)\).
+At an exterior point of contact with a nonhorizontal normal, the center \(s(h+2)\) in the original screen equals the horizontal intercept \(s(r+1)/(r-1)\) of that normal when \(r=(h+3)/(h+1)\), as in Ref.~\cite{shape}.
+The upper bound follows from the individual disks. For \(|z|<\sqrt c\), the objective diverges at both ends.
+At a minimizing \(h\) and \(z=sn_1\), the candidate \(P=(sh,0)+\beta(h)n\) has zero slack at \(h\) and
+\(D'(h)=B_q'(h)+2s\beta(h)n_1=0\).
+By Eq.~\eqref{eq:expand}, \(D\) is strictly convex at fixed \(P\). Thus \(P\) meets every constraint and realizes the support.
+Two distinct minimizing indices would force this same point to attain the support of both disks and give a second zero of the nonnegative strictly convex slack.
+The minimizer is unique. For any \(q<1\) this argument covers the full open range of \(z\) by choosing the auxiliary view \(j=1,\ s=\sqrt{1-q}\) and \(n_1=z/s\). It requires only convexity of the slack.
+
+For \(c>0\), the positive endpoint \(z=\sqrt c\) still has a finite minimizer.
+At the negative endpoint, Eq.~\eqref{eq:expand} gives a finite limiting objective at infinity.
+An infimum of affine functions is upper semicontinuous, and \(h>-1\) implies \(f_q(z+\epsilon)\ge f_q(z)-\epsilon\) for \(\epsilon>0\) in range.
+This gives right continuity there. Continuity of the support of a compact set extends the formula by taking directions tending to the negative horizontal axis when \(s=\sqrt c\).
+For instance, on the extremal face with \(s\ge\sqrt3-1\), \(c=s^2\) and \(t=h+1\),
+\[
+ \beta^2-(st+s+2/s)^2=8-s^2-4/s^2+8/t>0 .
+\]
+The difference of the positive square roots tends to zero. Hence \(f_q(-s)=2s+2/s\) is attained only in the limit, even at threshold.
+For \(c=0\) all disks are concentric.
+
+For fixed \(q<1\), \(f_q\) is strictly concave on the closed interval.
+Indeed any equality at a nontrivial interior convex combination would require its finite minimizer to minimize at both endpoint arguments. Stationarity \(\beta'(h)=-z\) forbids two different arguments.
+Consequently
+\begin{equation}\label{eq:width}
+ w(n)=f_q(sn_1)+f_q(-sn_1)
+\end{equation}
+decreases strictly with \(|sn_1|\) by evenness and strict concavity.
+For \(s>0\) this selects the unique minimum and maximum width directions up to sign.
+Recovery from \((2V,1-I/V)\) at known scale was stated explicitly in Ref.~\cite{johnson}, studied in Ref.~\cite{paugnat} and implemented numerically in Ref.~\cite{keeble}.
+Other observables include curvature radii \cite{wei} and a connected curve segment \cite{hioki}.
+Here the exact extremal widths give a direct proof. First \(2V\) determines \(q\) by Eq.~\eqref{eq:height}.
+At that \(q\), \(2I=f_q(s)+f_q(-s)\) determines \(s\ge0\).
+Recover \(|j|=\sqrt{q+s^2}\) and, when this is positive, \(\sin i=s/|j|\).
+The axis and extremal face are included. At zero spin inclination is immaterial.
+For angular widths this requires the angular scale \(M/D_{\rm obs}\) with observer distance \(D_{\rm obs}\) in the far-field limit. Recovering the dimensional \(|a|\) from \(|j|\) also requires \(M\). No claim of stable recovery from noisy widths follows from injectivity.
+
+\subsection{Varying inclination at fixed spin}
+The preceding monotonicity holds at fixed \(q\). To find the smallest \(I\) at fixed \(0<j<1\), now let \(s\) vary from zero to \(j\) with \(q=j^2-s^2\).
+Write \(h_R,h_L\) for the minimizers of \(\beta(h)+sh,\ \beta(h)-sh\) respectively.
+They remain in a common compact subinterval. The left end is controlled by \(8/(h+1)\), and at the right end \(\sqrt c-s=d^2/(\sqrt c+s)>0\) is bounded below at fixed spin.
+Uniqueness gives continuity of the minimizers. At either one,
+\begin{equation}\label{eq:derbeta}
+ \beta''=\frac{B_q''/2-(\beta')^2}{\beta}=\frac{d^2+8/(h+1)^3}{\beta}>0 .
+\end{equation}
+Thus the implicit function theorem applies along the branch. Comparing the two minimization inequalities and using stationarity gives \(h_R<h_L\) for \(s>0\).
+Let \(P(h)=(h+3)(h+1)\), \(r(h)=(h+3)/(h+1)\), so \(B_q=P(r^2-q)\).
+Differentiation of \(U=sh_R+\beta(h_R)\) and \(L=sh_L-\beta(h_L)\) cancels derivatives of the minimizing indices.
+Since \(\partial_s\beta=sP/\beta\) at fixed \(h\), both endpoint derivatives are given, at the corresponding indices, by
+\begin{equation}\label{eq:endder}
+ h-\frac{PB_q'}{2B_q}=\frac{2q}{r(h)^2-q}.
+\end{equation}
+Here \(Pr'=-2r\) and \(P'=2h+4\). As \(r(h_R)>r(h_L)\), the derivative of \(W=U-L\) is strictly negative for \(0<s<j\).
+
+At \(j=1\) the left minimizing index can go to infinity.
+On \(y=0\), direct minimization of Eq.~\eqref{eq:F} over \(r-1\ge0\) gives
+\(m=2+sx-\tfrac14\max\{|x+s|-2,0\}^2\).
+Solving on each piece yields the right endpoint \(x=s+2+2\sqrt{2+2s}\).
+The left endpoint is \(x=s-2-2\sqrt{2-2s}\) until \(s_c=\sqrt3-1\), then \(x=-2/s\), in agreement with the exterior roots in Ref.~\cite{good} and the face in Eq.~\eqref{eq:face}.
+Hence
+\begin{equation}\label{eq:extW}
+ W=
+ \begin{cases}
+ 4+2\sqrt{2+2s}+2\sqrt{2-2s},&0\le s\le s_c,\\
+ s+2+2/s+2\sqrt{2+2s},&s_c\le s\le1.
+ \end{cases}
+\end{equation}
+The first branch decreases strictly. On the second the derivative \(1-2/s^2+2/\sqrt{2+2s}\) increases strictly to zero.
+The values agree at \(s_c\), so the minimum is again equatorial.
+
+Finally, for \(s=j\ge0\) put \(X=2\cos(\pi/6+\gamma/3)\), \(Y=2\cos(\pi/6-\gamma/3)\).
+The triple-angle formula gives \(X^3-3X=-2j,\ Y^3-3Y=2j\).
+Thus \(X^2=p\) and \(Y^2\) are the equatorial photon radii.
+Substitution in Eq.~\eqref{eq:param} gives \(x_L=-j-X^3,\ x_R=-j+Y^3\), with Eq.~\eqref{eq:face} at \(X=1\) and the circular limit at \(j=0\).
+The equatorial trigonometric expression is also the leading far-field coefficient in Eq.~(50) of Ref.~\cite{bogush} (arXiv version 1).
+Combining it with the minimization over inclination yields
+\begin{equation}\label{eq:best}
+ 2I\ge X^3+Y^3=3(X+Y)=6\sqrt3\cos(\gamma/3)\ge9 .
+\end{equation}
+For nonzero spin the first equality requires equatorial viewing. The absolute minimum \(9\) requires extremality as well.
+Since \(\cos^2(\gamma/2)=(1+d)/2\), Eqs.~\eqref{eq:optimal}, \eqref{eq:fixed} and \eqref{eq:best} give Eq.~\eqref{eq:area}.
+
+
+\subsection{What a ratio alone determines}\label{sec:ratio}
+Write \(\kappa=I/V\).
+At fixed nonzero spin, \(\kappa\) decreases strictly from pole to equator because \(I\) decreases and \(V\) increases.
+Tsupko \cite{tsupko} identified the equatorial lower limit on spin from oblateness, gave exact equatorial endpoint constants and derived a near-extremal approximation in Eq.~(30) of that work.
+The inclination comparison and Eq.~\eqref{eq:best} give the exact bound over the full spin range,
+\begin{equation}\label{eq:ratio}
+ \kappa\ge\cos(\gamma/3),\qquad
+ |j|\ge\sin(3\arccos\kappa)=(4\kappa^2-1)\sqrt{1-\kappa^2},\qquad
+ \sqrt3/2\le\kappa\le1 .
+\end{equation}
+For \(j\ne0\) the lower spin limit is attained exactly at the equator.
+
+At a known nonpolar inclination the ratio determines \(|j|\) without a mass-to-distance scale.
+We prove strict monotonicity for the ideal critical curve underlying the numerical procedure in Ref.~\cite{keeble}. Thus at each such inclination the attainable ratios range from the extremal value at that inclination to 1.
+Treat \(q,s\) as independent variables with \(q\ge0,\ s\ge0,\ q+s^2<1\).
+For \(|z|<\sqrt{1-q}\) write \(h=h(z)\) for the minimizing index in Eq.~\eqref{eq:support} and set
+\begin{equation}\label{eq:ratioD}
+ T(z)=P(h)/\beta(h),\qquad D_z=1-q-z^2+8/(h+1)^3 .
+\end{equation}
+The compactness and implicit differentiation argument of Eq.~\eqref{eq:derbeta} applies locally in \((q,z)\), replacing \(s^2\) in the squared stationary slope by \(z^2\).
+Using Eq.~\eqref{eq:endder} yields
+\begin{equation}\label{eq:ratioDer}
+ h'(z)=-\frac{\beta(h)}{D_z},\qquad
+ \partial_q f_q(z)=-\frac{T(z)}2,\qquad
+ T'(z)=-\frac{h+4+2q/(r(h)^2-q)}{D_z}.
+\end{equation}
+For \(z>0\), \(h(z)<h(-z)\), so \(r(h(z))>r(h(-z))\) and \(D_z>D_{-z}>0\).
+The positive numerator in \(-T'(z)\) is smaller than at \(-z\).
+Thus \(T'(z)>T'(-z)\), giving \(T(s)+T(-s)>2T(0)\) for \(s>0\).
+At fixed \(s>0\),
+\begin{equation}\label{eq:ratioSign}
+ \partial_q(2I)=-[T(s)+T(-s)]/2<-T(0)=\partial_q(2V)<0.
+\end{equation}
+Since \(I<V\), this implies \(\partial_q\kappa<0\).
+At fixed \(q\), increasing \(s\) decreases \(\kappa\) strictly by Eq.~\eqref{eq:width}.
+For two spin magnitudes at fixed nonpolar inclination, first increase \(q\) at the smaller \(s\), then increase \(s\) at the larger \(q\).
+The first step stays subextremal and preserves \(\kappa=1\) when starting at zero spin.
+The second step is strict and includes the extremal endpoint.
+
+At fixed \(s\), comparison with \(q=0\) gives \(\kappa\le\cos[(\arcsin s)/3]\).
+This extends to \(q+s^2=1\) by continuity. Indeed the continuity of the radial minimum in Sec.~\ref{sec:ray} implies convergence of each extreme projection. Compactness bounds limit points from outside and every interior point persists under small changes, giving the reverse bound by density.
+Together with Eq.~\eqref{eq:ratio} this yields the two-sided constraint
+\begin{equation}\label{eq:sratio}
+ |j|\sin i\ \le\ (4\kappa^2-1)\sqrt{1-\kappa^2}\ \le\ |j| .
+\end{equation}
+If inclination is unknown, the allowed spin magnitudes for a given ratio fill the interval from the middle expression in Eq.~\eqref{eq:sratio} to 1. Indeed each such spin realizes the ratio by continuity between the polar and equatorial views. Near the axis or zero spin, a tiny change in the ratio can correspond to a large parameter uncertainty.
+
+\section{Checks and scope}\label{sec:checks}
+\textit{Numerical checks.}
+For fourteen parameter choices we compared Eq.~\eqref{eq:quadrature} or the circular evaluation with a separate polygon estimate from Eq.~\eqref{eq:F}.
+The latter uses rays from \(x=-s,y=0\), rational lower radii and outer supporting half-planes obtained by fixing a radius and bounding the norm below by a linear functional.
+For \(j=4/5,\ \sin^2 i=3/4\), the quadrature gives \(\A/(27\pi M^2)\simeq0.9464165373\), inside the polygon interval \([0.94641598,0.94641765]\).
+At \(j=1,\ i=\pi/4\) it gives \(0.87662758495\), consistent with Ref.~\cite{good}.
+At \(j=10^{-12}\) on the equator, polygon bounds straddle unity despite strict analytic comparison.
+Both methods share the Kerr constants and serve only as checks.
+
+\textit{Formal verification.}
+Related Lean developments check local Kerr separation and screen formulas \cite{grkit}, and spherical-orbit identities and extremal limits \cite{ksp}.
+Our Lean 4 development proves Eq.~\eqref{eq:feng} and its equality cases via Eq.~\eqref{eq:area2} from the physical radial quartic on the closed exterior, for both shadow conventions. Area is Lebesgue measure on the complex plane.
+The code checks the critical locus including its horizon part, the disk representation, optimality at prescribed and free centers, the diameter and strict spin ordering.
+Additional modules check the metric inversion and separation away from the axis in Boyer--Lindquist and horizon-regular charts, conservation along the specified angular equations, limiting screen projections given convergent data, and the finite radial clock for transverse crossing.
+In physical reciprocal radius \(v\), that clock is an increasing function with derivative \(1/\sqrt{v^4\R(1/v)}\), using the continuous value at zero and the dimensional potential.
+The code proves the equivalence of existence of this clock and strict radial positivity.
+
+The code also checks strict directional width ordering and the known-scale inference from two extreme widths.
+Written arguments cover existence and continuation of the geodesic flow on the stated charts, dominated convergence of areas, optimization over inclination at fixed spin, and the scale-free ratio in Sec.~\ref{sec:ratio}.
+The \href{https://github.com/Myles-Li/kerr-shadow-geometry/tree/v1.0.0}{Kerr shadow repository (v1.0.0)} provides the proofs, verification index and reproduction steps. Run \texttt{lake env bash check.sh} in \texttt{lean/} with the pinned dependencies.
+The text, code and checks used computer-assisted drafting and proof search.
+
+\section{Conclusions}
+An intersection of disks converts radial escape into a constraint on the filled Kerr shadow. It certifies two optimal circles and the area bounds, and explains how the extreme widths constrain spin. At fixed mass and inclination, aligning spin signs by reflection and then translating gives strict set inclusion and orders the areas.
+These statements apply to the vacuum impact plane at infinity. Finite-distance angles, wave absorption and the appearance of emitting plasma require additional modeling.
+
+\bibliography{refs}
+\end{document}
