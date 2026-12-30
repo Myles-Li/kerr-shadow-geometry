@@ -44,6 +44,6 @@ The formal proof starts with the physical radial quartic. The [verification inde
 
 ## License and attribution
 
-The [license notice](LICENSE.md) covers the original software and Lean sources under MIT and the original text, figures and explanatory material under CC BY 4.0. Third-party sources and dependencies retain their own terms. Please cite *Disk geometry and area bounds for Kerr black hole shadows*, version v1.0.0 or the exact commit, and the [versioned repository](https://github.com/Myles-Li/kerr-shadow-geometry/tree/v1.0.0).
+The [license notice](LICENSE.md) covers the original software and Lean sources under MIT and the original text, figures and explanatory material under CC BY 4.0. Third-party sources and dependencies retain their own terms. Please cite *Disk geometry and area bounds for Kerr black hole shadows*, version v1.0.0 or the exact commit, and the [versioned repository](https://github.com/Myles-Physics-Research/kerr-shadow-geometry/tree/v1.0.0).
 
 The archive contains original research files and local verification evidence. It excludes third-party paper PDFs, toolchains and dependency caches. The sources, code and text were developed with AI assistance. No journal acceptance or external peer review is implied. See [rights and attribution](LICENSE.md).
