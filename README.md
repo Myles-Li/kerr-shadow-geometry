@@ -1,5 +1,7 @@
 # Disk geometry and area bounds for Kerr black hole shadows
 
+[简体中文](README.zh.md)
+
 [Read the preprint](manuscript/paper.pdf) · [Area theorem](lean/Kerr/Main.lean#L139) · [Lean scope](lean/VERIFICATION.md) · [Reproduction](#reproduction) · [Rebuild the paper](manuscript/BUILD.md)
 
 How much of a parallel beam of light can a rotating black hole capture? In vacuum geometrical optics, the rays from one asymptotically flat Kerr exterior define a shadow on a flat impact plane. At extremal spin the outline can have a straight edge. Its horizontal and vertical spans alone would leave the area uncertain for a general convex shape. For Kerr, a family of disks describes the filled region exactly.
